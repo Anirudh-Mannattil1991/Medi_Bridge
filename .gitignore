@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Virtual environments
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Environment variables (keep .env but be careful with credentials)
+# .env
+
+# AWS
+.aws/
+
+# Streamlit
+.streamlit/
+
+# Output files
+output/
+*.pdf
+*.docx
